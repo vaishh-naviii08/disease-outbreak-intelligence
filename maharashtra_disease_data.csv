@@ -1,0 +1,7 @@
+district,month,year,dengue_cases,rainfall_mm,temperature_c,population
+Pune,June,2023,120,310,28,9429408
+Nashik,June,2023,85,280,27,6107187
+Aurangabad,June,2023,200,410,32,3701282
+Nagpur,June,2023,65,190,30,4653570
+Solapur,June,2023,90,260,31,4317756
+Kolhapur,June,2023,110,340,26,3876001
